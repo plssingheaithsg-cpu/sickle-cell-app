@@ -1,0 +1,87 @@
+body {
+    font-family:'Segoe UI',san-serif;
+    margin: 0;
+}
+
+/*NAVBAR*/
+header{
+position: fixed;
+width: 100%;
+background:#d32f2f;
+color:white;
+padding:15px 0;
+z-index: 1000;
+}
+
+.container {
+width: 90%;
+margin: auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/*HERO*/
+.hero{
+  height: 100vh;
+
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+   url('https://images.unsplash.com/photo-1579154204601-01588f351e67');
+
+   background-size: cover;
+   background-position: center;
+   color:white;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+}
+
+ /*BUTTON*/
+ .btn {
+  padding:12px 25px;
+  background:#ff5252;
+  color:white;
+  border: none;
+  border: radius 5px;
+  cursor: pointer;
+}
+
+/*SECTION*/
+.section{
+    padding: 80px 10%;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.light{
+    background-color: #f5f5f5;
+}
+
+/*REVEAL*/
+.reval{
+  opacity: 0;
+  transform: translate(40px);
+  transition: 0.6s;
+}
+.reval.active {
+ opacity: 1;
+ transform: translateY(0);
+}
+/*FOOTER*/
+footer {
+  background: #b71c1c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

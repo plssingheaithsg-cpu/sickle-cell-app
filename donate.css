@@ -1,0 +1,14 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: auto;   
+}
+
+/*NAVBAR*/
+header {
+    position: relative;
+    width: 100%;
+    background:#0ab5e9;
+    color:white;
+    padding:15px 0;
+    z-index: 1000;
+}
